@@ -61,5 +61,5 @@ Update the mid server name in properties:
 
 
 
-====================== END of Setup Instructions ===============================
+====================== END of Setup Instructions =====================
 
